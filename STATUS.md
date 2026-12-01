@@ -2,6 +2,15 @@
 
 截至 2026-11-25。证明稿、外部复审、算例核验、待证明及撤回按各自范围登记。
 
+## 2026-12-02 阶段进展
+
+本次归档为解析推导稿，尚无独立复审结论。
+
+- 整数偶谱有一条从 DKS 特解直接作 Petersson 投影的[全参数推导](research-log/2026-12-02-dgw/dks-integer-even-petersson.md)，包括[顶谱](research-log/2026-12-02-dgw/dks-top-even-petersson.md)。
+- [格点核构造](research-log/2026-12-02-dgw/dgw-integer-even-lattice-kernel.md)给出整数偶谱消去空间的基及权 10 算例。[水平格点的独立算法](research-log/2026-12-02-dgw/dgw-three-analytic-results.md)也导出权 8 的单 Eisenstein 修正为正号，与 DGW v2 (4.47) 的印刷符号相反。
+- 半整数偶源 SMF 的[非零频率 Jacobi 首项](research-log/2026-12-02-dgw/dgw-three-analytic-results.md)及[有理双 Bessel 特解和普通零频腿的有限反演](research-log/2026-12-02-dgw/dgw-half-even-rational-bessel-construction.md)已成稿。全族证明仍待将零频首项与 FKR 边界除数项精确匹配，并处理指标 1/2 的对数常数模。
+- 方法迁移记录包括[权 12 的 Rallis 测试](research-log/2026-12-02-dgw/rallis-dgw-6-4-4.md)及[精简版 seesaw 源码对照](research-log/2026-12-02-dgw/rh-tools-dgw-period-kernel.md)。
+
 ## DGW 原猜想与基准算例
 
 | 状态 | 命题 | 证据或缺口 |
