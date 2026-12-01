@@ -1,0 +1,100 @@
+# DGW 半整数偶源的零频腿与 FKR 边界项
+
+设 \(y=\tau_2,\ N=|n|>0,\ z=2\pi N\)。固定有序频率对 \((n,0)\)，权 \(m\) 的腿带频率 \(n\)，权 \(b\) 的腿取常数模。令 \(m,b\in\tfrac12+\mathbb Z_{\ge0}\)，\(d=s-m-b\) 为正奇数，并记
+\[
+ \alpha=2m-1,\quad \beta=2b-1,\quad M=m-\tfrac12,\quad S=s-\tfrac12,\quad
+ Z=s+m+b-1,\quad A=s+b-m,\quad B=s+m-b .
+\]
+因此 \(A=d+\beta+1,\ B=d+\alpha+1,\ Z=d+\alpha+\beta+1\)。沿用非零频率稿第六节的归一化
+\[
+ R=\frac{4\sqrt\pi\,\Gamma(S)\Gamma((d+1)/2)\Gamma(Z/2)}
+ {\pi^s\Gamma(m)\Gamma(b)\Gamma((A+1)/2)\Gamma((B+1)/2)} .
+\]
+用 \(\mathcal T g=\lim_{y\downarrow0}y^{s-1}g(y)\) 表示原高度的首项系数。本稿得到
+\[
+ \boxed{\mathcal T\widehat g_{n,0}=R N^{-Z}\sigma_\alpha(N)\,Z_d^{(\alpha,\beta)}(N).}
+\]
+这里 \(Z_d^{(\alpha,\beta)}\) 是 FKR 定理 1 的端点函数。下面从 DGW 源项直接计算；普通幂支用原附节的有限特解，对数支的齐次归一化在第二节给出。
+
+## 一、普通常数模的两支
+
+DGW 附录 A 的 Fourier 展开给出非零腿因子 \(D_m=4N^{-M}\sigma_\alpha(N)/\Gamma(m)\)，乘以 \(\sqrt y\,K_M(zy)\)。当 \(b>1/2\) 时，常数腿为 \(c_b y^b+c_{1-b}y^{1-b}\)，其中
+\[
+ c_b=\frac{2\zeta(2b)}{\pi^b},\qquad
+ c_{1-b}=\frac{2\Gamma(b-1/2)\zeta(2b-1)}{\pi^{b-1/2}\Gamma(b)} .
+\]
+令 \(L=y^2\partial_y^2-z^2y^2-s(s-1)\)，\(L g_t=y^{t+1/2}K_M(zy)\)。对 \(t=b,1-b\)，原附节的有限和末指标为 \(J=(s+t-m-2)/2\)，末阶为 \(l_J=m+1/2+J\)。递推分子分解成 \(-4(J-j)((s+m+1-t)/2+j)\)，故末系数为
+\[
+ v_J=\frac{2^{J-1}J!\,((s+m+1-t)/2)_J}{(1-t)_{J+1}z^{J+1}},
+\]
+其中 \((u)_j\) 是升阶乘。末项是唯一贡献 \(y^{1-s}\) 的项。将 \(v_J\) 乘以 \(2^{l_J-1}\Gamma(l_J)z^{-l_J}\)，用 \(z=2\pi N\) 得
+\[
+ T(t):=\mathcal T g_t=
+ \frac{\Gamma(S)\Gamma(1-t)}
+ {8(\pi N)^{S+t}}\,
+ \frac{\Gamma((S+t+M)/2)\Gamma((S+t-M)/2)}
+ {\Gamma((2+S-t+M)/2)\Gamma((2+S-t-M)/2)} . \tag{1}
+\]
+在这一步，(1) 只由两个离散幂的有限反演推出。
+
+将两支的 \(D_m c_t T(t)\) 各除以 \(F=R N^{-Z}\sigma_\alpha(N)\)。对 \(t=b\)，频率幂为 \(-M-S-b=-Z\)。对 Gamma 函数用二倍公式和反射公式，并用 \(\sin(\pi b)=(-1)^{\beta/2}\)，得到
+\[
+ \frac{D_m c_bT(b)}F
+ =\frac{\Gamma(d+\beta+1)}{\Gamma(d+1)}
+   \frac{(-1)^{\beta/2}\zeta(\beta+1)}{4(2\pi)^\beta}
+ =\binom{d+\beta}{d}\frac{\zeta'(-\beta)}2 .
+\]
+末等号来自 Riemann zeta 函数方程在负偶数处的一阶项。对 \(t=1-b\)，频率幂为 \(-B=-Z+\beta\)。同一二倍公式给出
+\[
+ \frac{D_m c_{1-b}T(1-b)}F
+ =\frac{2^\beta\Gamma(b-1/2)\Gamma(b)}{4\sqrt\pi}
+   \frac{\Gamma(B)}{\Gamma(Z)}\,N^\beta\zeta(\beta)
+ =\frac{(\beta-1)!(d+\alpha)!}{2(d+\alpha+\beta)!}\,N^\beta\zeta(\beta).
+\]
+两行之和恰为 \(Z_d^{(\alpha,\beta)}(N)\)。特别地，\(\zeta'(-\beta)\) 的交替符号保留在第一支中。
+
+## 二、\(b=1/2\) 的对数常数模
+
+在 DGW 常数模中令 \(b=1/2+\varepsilon\)。提取 \(2\sqrt{y/\pi}\) 后，两支的极点分别为 \(1/(2\varepsilon)\) 和 \(-1/(2\varepsilon)\)。用 \(\zeta(0)=-1/2,\ \zeta'(0)=-\tfrac12\log(2\pi)\) 和 \(\psi(1/2)=-\gamma-2\log2\)，有限部分给出
+\[
+ E(1/2)_0=2\sqrt{y/\pi}\,[\log y+\gamma-\log(4\pi)] .
+\]
+为对源项求导，保持 \(s,m,N\) 固定，在 \(t=1/2\) 附近直接构造 \(g_t\)。令 \(u(y)=\sqrt y\,I_S(zy),\ v(y)=\sqrt y\,K_S(zy)\)，则 \(uv'-u'v=-1\)。写 \(h_t(r)=r^{t-3/2}K_M(zr)\)，取
+\[
+ g_t(y)=v(y)\int_y^\infty u(r)h_t(r)\,dr
+       -u(y)\int_y^\infty v(r)h_t(r)\,dr .
+\]
+变参数公式给出所需正号的源项。取 \(M-S<\Re t<1\) 的小邻域时，两积分在无穷远收敛，解在无穷远满足 \(g_t=o(e^{-zy})\)，这唯一固定了齐次自由度。对 \(t\) 求导后仍满足此条件。该归一化也与 \(t=1/2\) 处有限特解的 \(O(y^{-1/2}e^{-zy})\) 行为相合。
+
+在原点，\(u h_t\) 可积，第二项乘以 \(y^{s-1}\) 后趋零，因为 \(S+\Re t>M\)；\(M=0\) 时的对数亦可积。这些估计在较小闭邻域上一致，加入一个 \(\log r\) 仍成立。因此首项及其 \(t\) 导数均可由下式计算：
+\[
+ \mathcal T g_t=2^{S-1}\Gamma(S) z^{-S-t}
+   \int_0^\infty x^{t-1} I_S(x)K_M(x)\,dx .
+\]
+具体地，令 \(p=(S+t+M)/2,\ q=(S+t-M)/2\)。将 \(I_S\) 展成幂级数、逐项用 \(K_M\) 的 Mellin 积分，得到
+\(2^{t-2}\Gamma(p)\Gamma(q)\,{}_2F_1(p,q;S+1;1)/\Gamma(S+1)\)
+作为上式中的积分值。实 \(t\) 时各项非负，邻域内由绝对收敛延拓；Gauss 求和的余量为 \(1-t\)。代回即得 (1)，从而此处的求导有一个在邻域内解同一固定算子方程的特解族作依据。
+
+现取 \(\beta=0,\ d=s-m-1/2\)。在 \(t=1/2\)，(1) 的分母两 Gamma 参数分别为 \(p+1/2,q+1/2\)。由 digamma 二倍公式及 \(\psi(k+1)=H_k-\gamma\)，
+\[
+ \frac{T'(1/2)}{T(1/2)}
+ =-\log(\pi N)-\psi(1/2)
+ +\tfrac12[\psi(p)+\psi(p+1/2)+\psi(q)+\psi(q+1/2)]
+ =H_{d+\alpha}+H_d-\gamma-\log(\pi N),
+\]
+其中 \(p,q\) 取 \(t=1/2\) 的值。又由 (1) 和 \(R\) 的定义，\(D_m(2/\sqrt\pi)T(1/2)=F/4\)。把对数源与常数源相加，得到
+\[
+ \boxed{\mathcal T\widehat g_{n,0}
+ =\frac F4[H_{d+\alpha}+H_d-\log(4\pi^2 N)] .}
+\]
+这正是 FKR 定理 1 的 \(\beta=0\) 分支。对数中的 \(N\) 来自对 \((\pi N)^{-t}\) 求导，另一常数 \(\log(4\pi)\) 来自 DGW 常数模。
+
+## 三、两端点的抵消
+
+交换 \(m,b\) 即得 \((0,n)\) 的系数，\(R,Z\) 对交换对称。由于 \(d\) 为奇数，FKR 在非零频率对卷积右侧给出的两项分别是 \(-Z_d^{(\alpha,\beta)}\sigma_\alpha\) 和 \(-Z_d^{(\beta,\alpha)}\sigma_\beta\)。两条零频腿各带正号，恰好逐项抵消；\(m=b\) 时两个有序端点都要计入。若采用第六节的非零频率对首项，FKR 恒等式作用于这些系数后仅余 \(R\,\tilde a(N)/N^{2s-1}\)，因为 \(Z+d=2s-1\)。
+
+## 证明范围与残余缺口
+
+本稿闭合了给定特解归一化下的两个端点首项。对数源的方程本身允许另加 \(\sqrt y K_S(zy)\)，上文用无穷远条件选定其系数。逐对非零频率的输入仍为未经独立复审的证明稿。要从 FKR 的系数恒等式过渡到完整 Fourier 模的小高度极限，还需给出允许交换极限与无限求和的尾项估计或等价论证。其余负幂及完整的模补全也超出本稿的首项结论。
+
+依据为本库基线 `c8b800f` 的《常规半整数偶源的有理双 Bessel 特解》附节及《DGW 两个整数谱输入及常规半整数 SMF 的周期核》第六节。原文定位为 DGW v2 §4.2、附录 A 的 Fourier 展开，以及 FKR 定理 1 的两支端点公式。[DGW v2](https://arxiv.org/abs/2501.03996v2) · [FKR](https://arxiv.org/abs/2312.00722)
