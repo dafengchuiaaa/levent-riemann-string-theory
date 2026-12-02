@@ -100,7 +100,9 @@ $$
 
 因 $e^{\tau\Delta_X}E(t)=e^{\tau t(t-1)}E(t)$ 且 $t(t-1)<\lambda$，积分绝对收敛并满足 $|F-G|\le\frac{C}{\lambda-t(t-1)}E(t)$。由谱定理，积分项等于 $(\lambda-\Delta_X)^{-1}U\in L^2(X)$，椭圆正则性给出 $F\in C^\infty(X)$ 且 $(\Delta-\lambda)F=P$。
 
-在增长阶上，当 $w\ge 2$ 时取 $t\in(1,\min(w,s))$ 即得 $F=O(y^w\log^r y)$；当 $w=1$ 时，$G=O(y\log^2 y)$ 且 $|F-G|\le C E(t)$ 对任意 $t>1$ 成立，进一步利用 $F$ 零模的常微分方程即得 $F-G=O(\log^3 y)$，故同样有 $F=O(y^w\log^r y)$。
+当 $w\ge2$ 时，取 $1<t<\min(w,s)$ 即得所需尖点增长。对 $w=1$，以下在整个尖点圆柱上估计热核修正。取光滑截断 $\chi(y)$，使其在 $y\le2$ 为零，在 $y\ge3$ 为一。在标准尖点取 $J=\chi F_p$ 并在其外延为零，其中 $F_p$ 是下节双对数腿的显式特解，满足 $(y^2\partial_y^2-\lambda)F_p=(4/\pi)y(\log y+c)^2$。由 $E(1/2)$ 的 Fourier 展开，其非常数部分在尖点关于 $x$ 一致指数衰减，故 $V=P-(\Delta-\lambda)J$ 在深尖点指数衰减，在其余紧部光滑有界。热半群的 $L^\infty$ 收缩性给出 $\|(\lambda-\Delta_X)^{-1}V\|_\infty\le\|V\|_\infty/\lambda$。于是 $\widetilde F=J-(\lambda-\Delta_X)^{-1}V$ 满足同一方程，在深尖点一致有 $\widetilde F=F_p+O(1)=O(y\log^2 y)$。
+
+为与上面的 $F$ 对接，注意 $F_p$ 与 $G_{\rm kr}$ 的 $y$ 乘对数多项式部分相同：在 $y\,\mathbb R[\log y]_{\le2}$ 上，$\Delta-\lambda$ 的对角元为 $-\lambda$，而两者的像在这一部分均为 $(4/\pi)y(\log y+c)^2$。故 $J-G_{\rm kr}=O(1+\log^3 y)\in L^2(X)$。两个预解算子项也属于 $L^2(X)$，故 $F-\widetilde F$ 为光滑的 $L^2$ 齐次解。完备模曲面的非正 Laplacian 没有正的 $L^2$ 特征值，故两解相等。特别地，$F-G_{\rm kr}=O(1+\log^3 y)$ 在尖点对 $x$ 一致。
 
 #### 3. 唯一性
 
